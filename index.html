@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZOO XATIKO — зоомагазин в Ташкенте, круглосуточно</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f3fbfa; --surface:#ffffff; --ink:#0f2b33; --muted:#4a6670;
+  --teal:#0b7f86; --teal-d:#075a60; --sun:#ffc533; --sun-ink:#3a2a00; --line:#cfe6e4;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#0a1a1e; --surface:#11282d; --ink:#e8f4f3; --muted:#9fbcc0;
+    --teal:#3cc4c9; --teal-d:#7fe0e3; --line:#1f3d43;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#0a1a1e; --surface:#11282d; --ink:#e8f4f3; --muted:#9fbcc0;
+  --teal:#3cc4c9; --teal-d:#7fe0e3; --line:#1f3d43;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:"Unbounded","Trebuchet MS",Arial,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.logo{font-family:"Unbounded",Arial,sans-serif;font-weight:800;font-size:20px;text-decoration:none;color:var(--teal-d);letter-spacing:.02em}
+nav{display:flex;gap:18px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--teal)}
+@media (max-width:560px){nav{display:none}}
+
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center;padding:36px 0 64px}
+.hero h1{font-size:clamp(30px,5.4vw,54px);font-weight:800;color:var(--ink)}
+.hero p{max-width:46ch;color:var(--muted);margin:20px 0 28px;font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--teal);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--sun);border-color:var(--sun);color:var(--sun-ink)}
+.btn.ghost{color:var(--teal-d)}
+
+/* clock: the one memorable element */
+.clock{background:var(--teal);color:#fff;border-radius:50%;aspect-ratio:1;display:grid;place-items:center;text-align:center;padding:28px;position:relative;max-width:340px;justify-self:center;width:100%}
+.clock::before{content:"";position:absolute;inset:14px;border:3px dashed rgba(255,255,255,.55);border-radius:50%}
+.clock b{display:block;font-family:"Unbounded",Arial,sans-serif;font-size:clamp(54px,9vw,84px);font-weight:800;line-height:1}
+.clock span{display:block;font-weight:800;font-size:18px;margin-top:6px}
+.clock small{display:block;margin-top:10px;font-size:14px;opacity:.9}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--sun);margin-right:6px;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.clock{max-width:260px;order:-1}}
+
+section{padding:56px 0}
+section h2{font-size:clamp(24px,3.6vw,34px);font-weight:800;margin-bottom:10px}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 30px}
+
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.item{background:var(--surface);border:2px solid var(--line);border-radius:22px;padding:22px}
+.item:nth-child(2){border-radius:22px 22px 22px 60px}
+.item:nth-child(3){border-radius:60px 22px 22px 22px}
+.item h3{font-size:17px;margin-bottom:8px;color:var(--teal-d)}
+.item p{margin:0;color:var(--muted);font-size:16px}
+
+.band{background:var(--teal);color:#fff}
+.band h2{color:#fff}
+.band .lead{color:rgba(255,255,255,.88)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:8px}
+.facts div{border-left:4px solid var(--sun);padding-left:14px}
+.facts strong{display:block;font-family:"Unbounded",Arial,sans-serif;font-size:22px}
+.facts span{font-size:15px;opacity:.9}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+@media (max-width:760px){.contact{grid-template-columns:1fr}}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:22px;padding:26px}
+dl{margin:0}
+dt{font-weight:800;color:var(--teal-d);margin-top:14px}
+dt:first-child{margin-top:0}
+dd{margin:2px 0 0;color:var(--ink)}
+dd a{color:var(--teal);font-weight:700}
+label{display:block;font-weight:700;margin:12px 0 4px;font-size:15px}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:10px 12px}
+textarea{min-height:96px;resize:vertical}
+.card button{margin-top:16px;font:inherit;font-weight:800;cursor:pointer;border:0;background:var(--sun);color:var(--sun-ink);padding:12px 24px;border-radius:999px}
+#status{margin:12px 0 0;font-weight:700;color:var(--teal-d);min-height:1.5em}
+
+footer{padding:28px 0 40px;color:var(--muted);font-size:15px;border-top:2px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="#top">ZOO XATIKO</a>
+    <nav aria-label="Разделы">
+      <a href="#catalog">Что у нас есть</a>
+      <a href="#about">О магазине</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>Всё для питомца — в любой час дня и ночи</h1>
+        <p>Зоомагазин в Ташкенте: корма, домики, клетки и аксессуары. Закончился корм в два часа ночи? Мы открыты.</p>
+        <div class="btns">
+          <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=76V7%2B36F+Tashkent" target="_blank" rel="noopener">Построить маршрут</a>
+          <a class="btn ghost" href="#contacts">Написать нам</a>
+        </div>
+      </div>
+      <div class="clock" role="img" aria-label="Работаем круглосуточно">
+        <div><b>24/7</b><span>круглосуточно</span><small><i class="dot"></i>Рейтинг 5,0 на Google Картах</small></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<section id="catalog">
+  <div class="wrap">
+    <h2>Что у нас есть</h2>
+    <p class="lead">Полки с кормом и товарами для ухода, домики для кошек и собак, клетки для мелких питомцев.</p>
+    <div class="shelf">
+      <div class="item"><h3>Корма</h3><p>Сухие и влажные корма, лакомства и добавки для кошек, собак, птиц и грызунов.</p></div>
+      <div class="item"><h3>Домики и клетки</h3><p>Лежанки, домики, клетки и переноски разных размеров.</p></div>
+      <div class="item"><h3>Аксессуары</h3><p>Миски, ошейники, поводки, игрушки и средства по уходу.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="band">
+  <div class="wrap">
+    <h2>О магазине</h2>
+    <p class="lead">Небольшой магазин с широким выбором, где можно спросить совета и забрать нужное сразу.</p>
+    <div class="facts">
+      <div><strong>24/7</strong><span>работаем без выходных и перерывов</span></div>
+      <div><strong>5,0</strong><span>средняя оценка на Google Картах</span></div>
+      <div><strong>Ташкент</strong><span>удобно добраться по карте</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <h2>Контакты</h2>
+    <p class="lead">Приезжайте в любое время или напишите нам — ответим в ближайшее время.</p>
+    <div class="contact">
+      <div class="card">
+        <dl>
+          <dt>Адрес</dt>
+          <dd>Ташкент, Узбекистан<br>Plus Code: 76V7+36F, 100096</dd>
+          <dt>Часы работы</dt>
+          <dd>Круглосуточно</dd>
+          <dt>Эл. почта</dt>
+          <dd><a href="mailto:hello.zooxatiko@mail.uz">hello.zooxatiko@mail.uz</a></dd>
+          <dt>На карте</dt>
+          <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=76V7%2B36F+Tashkent" target="_blank" rel="noopener">Открыть в Google Картах</a></dd>
+        </dl>
+      </div>
+      <div class="card">
+        <form id="f">
+          <label for="n">Ваше имя</label>
+          <input id="n" name="n" autocomplete="name" required>
+          <label for="m">Сообщение</label>
+          <textarea id="m" name="m" required></textarea>
+          <button type="submit">Отправить письмо</button>
+          <p id="status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>© 2026 ZOO XATIKO, Ташкент. Круглосуточный зоомагазин.</footer>
+</div>
+
+<script>
+document.getElementById('f').addEventListener('submit', function(e){
+  e.preventDefault();
+  var n = document.getElementById('n').value.trim();
+  var m = document.getElementById('m').value.trim();
+  var url = 'mailto:hello.zooxatiko@mail.uz?subject=' + encodeURIComponent('Сообщение с сайта от ' + n) + '&body=' + encodeURIComponent(m);
+  document.getElementById('status').textContent = 'Открываем почтовое приложение…';
+  window.location.href = url;
+});
+</script>
+</body>
+</html>

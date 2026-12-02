@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZOO XATIKO — зоомагазин и груминг в Ташкенте</title>
+<meta name="description" content="ZOO XATIKO — зоомагазин в Ташкенте: корма, аксессуары, птицы, рыбки, грызуны, террариумы и профессиональный груминг. Работаем с 9:00 до 22:00. Тел. +998 93 004 64 34.">
+<meta property="og:title" content="ZOO XATIKO — зоомагазин и груминг в Ташкенте">
+<meta property="og:description" content="Корма, аксессуары, питомцы и профессиональный груминг. Ташкент, 9:00–22:00.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffd028">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"PetStore","name":"ZOO XATIKO","telephone":["+998930046434","+998946331199"],"address":{"@type":"PostalAddress","addressLocality":"Tashkent","addressCountry":"UZ"},"hasMap":"https://www.google.com/maps/search/?api=1&query=76V7%2B36F+Tashkent","sameAs":["https://t.me/zoo_xatiko","https://www.instagram.com/zoo_xatiko/"]}
+</script>
+<style>
+:root{--ink:#14161a;--yellow:#ffd028;--sky:#6fd0f5;--coral:#ff8372;--mint:#86e3b6;--lilac:#c9b4ff;--paper:#fffdf6;--muted:#262a31}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Nunito",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:19px;line-height:1.65;padding-bottom:84px}
+h1,h2,h3{font-family:"Unbounded","Trebuchet MS",Arial,sans-serif;margin:0;line-height:1.12;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+svg.i{width:1.1em;height:1.1em;fill:currentColor;vertical-align:-.15em}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--yellow);border-bottom:3px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Unbounded",Arial,sans-serif;font-weight:900;font-size:19px;text-decoration:none}
+.logo svg{width:30px;height:30px}
+nav{display:flex;gap:24px;font-weight:800;font-size:18px}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px}
+.lang{display:flex;border:3px solid var(--ink);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{font:inherit;font-weight:800;font-size:16px;border:0;background:transparent;color:var(--ink);padding:7px 15px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--yellow)}
+@media (max-width:640px){nav{display:none}}
+
+/* hero */
+.hero{background:var(--yellow);padding:44px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(32px,6vw,62px);font-weight:900}
+.hero p{font-size:clamp(20px,2.6vw,24px);max-width:42ch;margin:22px 0 30px;font-weight:800;line-height:1.5}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;font-size:19px;border:3px solid var(--ink);border-radius:999px;font-weight:800;text-decoration:none;background:var(--paper);box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.dark{background:var(--ink);color:var(--yellow);box-shadow:4px 4px 0 rgba(20,22,26,.35)}
+.stickers{display:grid;gap:16px;justify-items:start}
+.sticker{border:3px solid var(--ink);border-radius:24px;padding:16px 20px;font-weight:800;box-shadow:6px 6px 0 var(--ink);max-width:320px}
+.sticker b{display:block;font-family:"Unbounded",Arial,sans-serif;font-size:32px;line-height:1.1}
+.sticker small{font-size:18px;font-weight:800}
+.s1{background:var(--paper);transform:rotate(-2.5deg)}
+.s2{background:var(--sky);transform:rotate(2deg);margin-left:28px}
+.s3{background:var(--coral);transform:rotate(-1.5deg)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#999;margin-right:8px;border:2px solid var(--ink)}
+.open .dot{background:#22c55e}
+@media (max-width:780px){.hero .wrap{grid-template-columns:1fr}.stickers{grid-template-columns:1fr 1fr;justify-items:stretch}.s2{margin-left:0}.s3{grid-column:1/-1}}
+@media (max-width:420px){.stickers{grid-template-columns:1fr}}
+
+/* marquee: the one moving thing */
+.strip{background:var(--ink);color:var(--yellow);overflow:hidden;border-bottom:3px solid var(--ink);white-space:nowrap;padding:15px 0;font-family:"Unbounded",Arial,sans-serif;font-weight:700;font-size:21px}
+.strip div{display:inline-block;padding-left:100%;animation:run 38s linear infinite}
+.strip span{margin:0 26px}
+@keyframes run{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.strip div{animation:none;padding-left:20px}.strip{overflow-x:auto}html{scroll-behavior:auto}.btn{transition:none}}
+
+section{padding:64px 0}
+h2{font-size:clamp(28px,4.6vw,44px);font-weight:900;margin-bottom:14px}
+.lead{max-width:56ch;color:var(--muted);margin:0 0 34px;font-size:clamp(20px,2.4vw,23px);font-weight:700;line-height:1.55}
+
+/* categories */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.tile{border:3px solid var(--ink);border-radius:26px;padding:22px;box-shadow:6px 6px 0 var(--ink)}
+.tile .e{font-size:46px;line-height:1;display:block;margin-bottom:12px}
+.tile h3{font-size:23px;margin-bottom:10px}
+.tile p{margin:0;font-weight:800;font-size:19px;line-height:1.5}
+.t1{background:var(--yellow)}.t2{background:var(--sky)}.t3{background:var(--mint)}
+.t4{background:var(--lilac)}.t5{background:var(--coral)}.t6{background:#ffe9a8}
+
+/* grooming */
+.groom{background:var(--ink);color:#fff}
+.groom .wrap{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+.groom h2{color:var(--yellow)}
+.groom .btn{color:var(--ink);background:var(--yellow);border-color:var(--yellow);box-shadow:4px 4px 0 rgba(255,208,40,.35)}
+.groom .btn:hover{box-shadow:2px 2px 0 rgba(255,208,40,.35)}
+.groom p{max-width:50ch;font-size:clamp(20px,2.4vw,23px);font-weight:700;line-height:1.55;margin:0 0 26px}
+.groom .big{font-size:clamp(70px,12vw,130px);line-height:1}
+@media (max-width:640px){.groom .wrap{grid-template-columns:1fr}.groom .big{order:-1}}
+
+/* about */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;margin-top:30px}
+.fact{border:3px solid var(--ink);border-radius:26px;padding:20px 22px;background:#fff}
+.fact b{display:block;font-family:"Unbounded",Arial,sans-serif;font-size:38px;font-weight:900}
+.fact span{display:block;font-size:20px;font-weight:800;color:var(--ink);line-height:1.4}
+
+/* contacts */
+.contacts{background:var(--sky);border-top:3px solid var(--ink)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+@media (max-width:760px){.cgrid{grid-template-columns:1fr}}
+.stack{display:grid;gap:14px}
+.stack .btn{justify-content:flex-start;font-size:18px}
+.stack small{display:block;font-weight:700;font-size:13px;opacity:.75}
+.info{font-size:20px;background:var(--paper);border:3px solid var(--ink);border-radius:26px;padding:24px;box-shadow:6px 6px 0 var(--ink)}
+.info dt{font-weight:900;font-size:16px;text-transform:uppercase;letter-spacing:.06em;margin-top:20px}
+.info dt:first-child{margin-top:0}
+.info dd{margin:4px 0 0;font-weight:700}
+.info a{font-weight:800}
+
+footer{padding:30px 0;font-size:18px;font-weight:700;color:var(--ink)}
+
+/* mobile call bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--yellow);border-top:3px solid var(--ink)}
+.bar a{flex:1;text-align:center;padding:13px;font-size:19px;border:3px solid var(--ink);border-radius:999px;font-weight:800;text-decoration:none;background:var(--paper)}
+.bar a:first-child{background:var(--ink);color:var(--yellow)}
+@media (max-width:780px){.bar{display:flex}}
+@media (min-width:781px){body{padding-bottom:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="paw" viewBox="0 0 32 32"><ellipse cx="7" cy="14" rx="3.2" ry="4.2"/><ellipse cx="13" cy="8" rx="3.2" ry="4.4"/><ellipse cx="20" cy="8" rx="3.2" ry="4.4"/><ellipse cx="26" cy="14" rx="3.2" ry="4.2"/><path d="M16 15c-5 0-9 4.4-9 8 0 2.6 2.2 3.6 4.4 3.3 1.6-.2 2.8-.8 4.6-.8s3 .6 4.6.8c2.2.3 4.4-.7 4.4-3.3 0-3.6-4-8-9-8z"/></symbol>
+  <symbol id="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="tg" viewBox="0 0 24 24"><path d="M21.9 3.6 2.7 11c-1.3.5-1.3 1.3-.2 1.6l4.9 1.5 1.9 5.8c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.8-.8l3.2-15.2c.3-1.3-.5-1.9-1.4-1.5zM8.5 13.3l9.8-6.2c.5-.3.9-.1.5.2l-8.1 7.3-.3 3.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><svg><use href="#paw"/></svg>ZOO XATIKO</a>
+    <nav aria-label="Menu">
+      <a href="#catalog" data-k="n1">Что у нас есть</a>
+      <a href="#grooming" data-k="n2">Груминг</a>
+      <a href="#contacts" data-k="n3">Контакты</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Язык / Til">
+      <button type="button" data-l="ru" aria-pressed="true">RU</button>
+      <button type="button" data-l="uz" aria-pressed="false">UZ</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1 data-k="h1">Всё для вашего питомца в одном месте</h1>
+        <p data-k="hp">Зоомагазин в Ташкенте: корма, аксессуары, птицы, рыбки, грызуны, террариумы и профессиональный груминг.</p>
+        <div class="btns">
+          <a class="btn dark" href="tel:+998930046434"><svg class="i"><use href="#ph"/></svg><span data-k="call">Позвонить</span></a>
+          <a class="btn" href="https://t.me/zoo_xatiko" target="_blank" rel="noopener"><svg class="i"><use href="#tg"/></svg><span data-k="tgw">Написать в Telegram</span></a>
+        </div>
+      </div>
+      <div class="stickers">
+        <div class="sticker s1" id="st"><b><span class="dot"></span><span id="stt">9:00–22:00</span></b><small id="sts" data-k="hrs">Часы работы</small></div>
+        <div class="sticker s2"><b>5+</b><small data-k="exp">лет опыта</small></div>
+        <div class="sticker s3"><b data-k="gr">Груминг</b><small data-k="grs">для вашего питомца</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="strip" aria-hidden="true"><div>
+    <span data-k="m1">Корма</span>🐾<span data-k="m2">Кошки</span>🐾<span data-k="m3">Птицы</span>🐾<span data-k="m4">Рыбки</span>🐾<span data-k="m5">Грызуны</span>🐾<span data-k="m6">Террариум</span>🐾<span data-k="m7">Груминг</span>🐾<span data-k="m1">Корма</span>🐾<span data-k="m2">Кошки</span>🐾<span data-k="m3">Птицы</span>🐾<span data-k="m4">Рыбки</span>🐾
+  </div></div>
+</main>
+
+<section id="catalog">
+  <div class="wrap">
+    <h2 data-k="c_h">Что у нас есть</h2>
+    <p class="lead" data-k="c_l">Выбирайте по питомцу — всё нужное найдётся на наших полках.</p>
+    <div class="tiles">
+      <div class="tile t1"><span class="e">🍖</span><h3 data-k="a1h">Корма</h3><p data-k="a1p">Сухие и влажные корма, лакомства и добавки.</p></div>
+      <div class="tile t2"><span class="e">🐱</span><h3 data-k="a2h">Кошки</h3><p data-k="a2p">Лежанки, домики, переноски и игрушки для кошек.</p></div>
+      <div class="tile t3"><span class="e">🦜</span><h3 data-k="a3h">Птицы</h3><p data-k="a3p">Птицы, клетки, корм и аксессуары.</p></div>
+      <div class="tile t4"><span class="e">🐠</span><h3 data-k="a4h">Рыбки</h3><p data-k="a4p">Аквариумные рыбки. Подскажем, что подойдёт.</p></div>
+      <div class="tile t5"><span class="e">🐰</span><h3 data-k="a5h">Грызуны</h3><p data-k="a5p">Кролики и грызуны: клетки, корм, домики.</p></div>
+      <div class="tile t6"><span class="e">🦎</span><h3 data-k="a6h">Террариум</h3><p data-k="a6p">Рептилии и товары для террариума.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="grooming" class="groom">
+  <div class="wrap">
+    <div>
+      <h2 data-k="g_h">Профессиональный груминг</h2>
+      <p data-k="g_p">Стрижка и уход за шерстью вашего питомца. Запишитесь по телефону или в Telegram — подберём удобное время.</p>
+      <div class="btns">
+        <a class="btn" href="tel:+998930046434"><svg class="i"><use href="#ph"/></svg><span data-k="book">Записаться</span></a>
+      </div>
+    </div>
+    <div class="big" aria-hidden="true">✂️</div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2 data-k="b_h">Коротко о нас</h2>
+    <p class="lead" data-k="b_p">ZOO XATIKO — небольшой зоомагазин в Ташкенте. Больше 5 лет помогаем выбрать корм, аксессуары и всё для ухода за питомцем.</p>
+    <div class="facts">
+      <div class="fact"><b>5+</b><span data-k="f1">лет опыта</span></div>
+      <div class="fact"><b>9–22</b><span data-k="f2">часы работы магазина</span></div>
+      <div class="fact"><b>6</b><span data-k="f3">направлений: от кошек до рептилий</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacts" class="contacts">
+  <div class="wrap">
+    <h2 data-k="k_h">Приезжайте или пишите</h2>
+    <p class="lead" style="color:var(--ink)" data-k="k_l">Позвоните, напишите в Telegram или заходите в магазин.</p>
+    <div class="cgrid">
+      <div class="stack">
+        <a class="btn dark" href="tel:+998930046434"><svg class="i"><use href="#ph"/></svg><span>+998 93 004 64 34</span></a>
+        <a class="btn" href="tel:+998946331199"><svg class="i"><use href="#ph"/></svg><span>+998 94 633 11 99</span></a>
+        <a class="btn" href="https://t.me/zoo_xatiko" target="_blank" rel="noopener"><svg class="i"><use href="#tg"/></svg><span>Telegram @zoo_xatiko</span></a>
+        <a class="btn" href="https://www.instagram.com/zoo_xatiko/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram @zoo_xatiko</span></a>
+      </div>
+      <div class="info">
+        <dl>
+          <dt data-k="k_t">Часы работы</dt><dd>9:00–22:00</dd>
+          <dt data-k="k_a">Адрес</dt><dd><span data-k="k_ad">Ташкент, Узбекистан</span><br>Plus Code: 76V7+36F</dd>
+          <dt data-k="k_m">На карте</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=76V7%2B36F+Tashkent" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg> <span data-k="k_mo">Построить маршрут в Google Картах</span></a></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap" data-k="foot">© 2026 ZOO XATIKO, Ташкент. Зоомагазин и груминг.</div></footer>
+
+<div class="bar">
+  <a href="tel:+998930046434" data-k="call">Позвонить</a>
+  <a href="https://t.me/zoo_xatiko" target="_blank" rel="noopener">Telegram</a>
+</div>
+
+<script>
+(function(){
+  var UZ = {
+    n1:"Nimalar bor",n2:"Grooming",n3:"Aloqa",
+    h1:"Uy hayvoningiz uchun hamma narsa bir joyda",
+    hp:"Toshkentdagi zoomagazin: yem, aksessuarlar, qushlar, baliqlar, kemiruvchilar, terrariumlar va professional grooming.",
+    call:"Qo‘ng‘iroq qilish",tgw:"Telegramga yozish",hrs:"Ish vaqti",exp:"yillik tajriba",gr:"Grooming",grs:"uy hayvoningiz uchun",
+    m1:"Yem",m2:"Mushuklar",m3:"Qushlar",m4:"Baliqlar",m5:"Kemiruvchilar",m6:"Terrarium",m7:"Grooming",
+    c_h:"Bizda nimalar bor",c_l:"Uy hayvoningizga qarab tanlang — kerakli hamma narsa javonlarimizda.",
+    a1h:"Yem",a1p:"Quruq va nam ozuqalar, mazali mukofotlar va qo‘shimchalar.",
+    a2h:"Mushuklar",a2p:"Mushuklar uchun yotoqlar, uychalar, ko‘chma qafaslar va o‘yinchoqlar.",
+    a3h:"Qushlar",a3p:"Qushlar, qafaslar, ozuqa va aksessuarlar.",
+    a4h:"Baliqlar",a4p:"Akvarium baliqlari. Nima mos kelishini aytib beramiz.",
+    a5h:"Kemiruvchilar",a5p:"Quyonlar va kemiruvchilar: qafaslar, ozuqa, uychalar.",
+    a6h:"Terrarium",a6p:"Sudralib yuruvchilar va terrarium uchun mahsulotlar.",
+    g_h:"Professional grooming",g_p:"Uy hayvoningizning junini qirqish va parvarish qilish. Telefon yoki Telegram orqali yoziling — qulay vaqtni tanlaymiz.",book:"Yozilish",
+    b_h:"Biz haqimizda",b_p:"ZOO XATIKO — Toshkentdagi kichik zoomagazin. 5 yildan ortiq vaqtdan beri yem, aksessuarlar va hayvon parvarishi uchun hamma narsani tanlashga yordam beramiz.",
+    f1:"yillik tajriba",f2:"do‘kon ish vaqti",f3:"yo‘nalish: mushuklardan sudralib yuruvchilargacha",
+    k_h:"Keling yoki yozing",k_l:"Qo‘ng‘iroq qiling, Telegramga yozing yoki do‘konimizga kiring.",
+    k_t:"Ish vaqti",k_a:"Manzil",k_ad:"Toshkent, O‘zbekiston",k_m:"Xaritada",k_mo:"Google Xaritada yo‘nalish olish",
+    foot:"© 2026 ZOO XATIKO, Toshkent. Zoomagazin va grooming.",
+    open:"Hozir ochiq — 22:00 gacha",closed:"Hozir yopiq — 9:00 da ochamiz",
+    title:"ZOO XATIKO — Toshkentdagi zoomagazin va grooming",
+    desc:"ZOO XATIKO — Toshkentdagi zoomagazin: yem, aksessuarlar, qushlar, baliqlar, kemiruvchilar, terrariumlar va professional grooming. Ish vaqti 9:00–22:00. Tel. +998 93 004 64 34."
+  };
+  var RU = {open:"Сейчас открыто — до 22:00",closed:"Сейчас закрыто — откроемся в 9:00",
+    title:document.title,desc:document.querySelector('meta[name=description]').content};
+  var els = document.querySelectorAll('[data-k]');
+  els.forEach(function(el){ RU[el.dataset.k] = el.innerHTML; });
+  var lang = 'ru';
+
+  function isOpen(){
+    try{
+      var h = +new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tashkent',hour:'numeric',hour12:false}).format(new Date());
+      return h >= 9 && h < 22;
+    }catch(e){ return null; }
+  }
+  function status(){
+    var o = isOpen(), t = document.getElementById('stt'), s = document.getElementById('st');
+    if(o === null) return;
+    var d = lang === 'uz' ? UZ : RU;
+    t.textContent = o ? d.open : d.closed;
+    s.classList.toggle('open', o);
+  }
+  function setLang(l, save){
+    lang = l;
+    var d = l === 'uz' ? UZ : RU;
+    els.forEach(function(el){ if(d[el.dataset.k] != null) el.innerHTML = d[el.dataset.k]; });
+    document.documentElement.lang = l;
+    document.title = d.title;
+    document.querySelector('meta[name=description]').content = d.desc;
+    document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.l === l); });
+    status();
+    if(save){ try{ localStorage.setItem('zx-lang', l); }catch(e){} }
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click', function(){ setLang(b.dataset.l, true); });
+  });
+  var saved = null;
+  try{ saved = localStorage.getItem('zx-lang'); }catch(e){}
+  var guess = saved || (/^uz/i.test(navigator.language || '') ? 'uz' : 'ru');
+  status();
+  if(guess === 'uz') setLang('uz', false);
+  setInterval(status, 60000);
+})();
+</script>
+</body>
+</html>
